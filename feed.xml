@@ -8,7 +8,14 @@
     <copyright>Coventry Public Schools</copyright>
     <ttl>15</ttl>
     <atom:link href="https://cps-news.github.io/coventry-news-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 10:59:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:15:34 +0000</lastBuildDate>
+    <item>
+      <title>GHR: Weekly Update - 12/02/26</title>
+      <link>https://www.coventrypublicschools.org/article/3637655</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3637655</guid>
+      <pubDate>2026-12-02</pubDate>
+      <description>Coventry Public Schools: GHR: Weekly Update - 12/02/26</description>
+    </item>
     <item>
       <title>CGS: The Weekly Splash - 11/25/26</title>
       <link>https://www.coventrypublicschools.org/article/3628298</link>
@@ -141,13 +148,6 @@
       <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3232904</guid>
       <pubDate>2026-11-04</pubDate>
       <description>Coventry Public Schools: GHR: Weekly Update - 11/4/26</description>
-    </item>
-    <item>
-      <title>CHS: Senior Wins Statewide Scholarship!</title>
-      <link>https://www.coventrypublicschools.org/article/3228886</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3228886</guid>
-      <pubDate>2026-11-02</pubDate>
-      <description>Coventry Public Schools: CHS: Senior Wins Statewide Scholarship!</description>
     </item>
   </channel>
 </rss>

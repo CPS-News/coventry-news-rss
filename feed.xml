@@ -8,7 +8,21 @@
     <copyright>Coventry Public Schools</copyright>
     <ttl>15</ttl>
     <atom:link href="https://cps-news.github.io/coventry-news-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 11:20:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:28:47 +0000</lastBuildDate>
+    <item>
+      <title>GHR: Upcoming Winter Clubs</title>
+      <link>https://www.coventrypublicschools.org/article/3648509</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3648509</guid>
+      <pubDate>2026-12-08</pubDate>
+      <description>Coventry Public Schools: GHR: Upcoming Winter Clubs</description>
+    </item>
+    <item>
+      <title>CGS: Food Drive</title>
+      <link>https://www.coventrypublicschools.org/article/3648434</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3648434</guid>
+      <pubDate>2026-12-08</pubDate>
+      <description>Coventry Public Schools: CGS: Food Drive</description>
+    </item>
     <item>
       <title>CPS Families - Inclement Weather-Related Decisions 2026-2027</title>
       <link>https://www.coventrypublicschools.org/article/3645278</link>
@@ -134,20 +148,6 @@
       <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3242425</guid>
       <pubDate>2026-11-09</pubDate>
       <description>Coventry Public Schools: CGS Extended Day Programming</description>
-    </item>
-    <item>
-      <title>CGS: The Weekly Splash - 11/6/26</title>
-      <link>https://www.coventrypublicschools.org/article/3242419</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3242419</guid>
-      <pubDate>2026-11-09</pubDate>
-      <description>Coventry Public Schools: CGS: The Weekly Splash - 11/6/26</description>
-    </item>
-    <item>
-      <title>CHS: Excels in College and Career Readiness</title>
-      <link>https://www.coventrypublicschools.org/article/3233052</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3233052</guid>
-      <pubDate>2026-11-04</pubDate>
-      <description>Coventry Public Schools: CHS: Excels in College and Career Readiness</description>
     </item>
   </channel>
 </rss>

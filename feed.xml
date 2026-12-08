@@ -8,7 +8,21 @@
     <copyright>Coventry Public Schools</copyright>
     <ttl>15</ttl>
     <atom:link href="https://cps-news.github.io/coventry-news-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 11:26:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:45:06 +0000</lastBuildDate>
+    <item>
+      <title>CPS Families - Inclement Weather-Related Decisions 2026-2027</title>
+      <link>https://www.coventrypublicschools.org/article/3645278</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3645278</guid>
+      <pubDate>2026-12-07</pubDate>
+      <description>Coventry Public Schools: CPS Families - Inclement Weather-Related Decisions 2026-2027</description>
+    </item>
+    <item>
+      <title>CGS: The Weekly Splash - 12/4/26</title>
+      <link>https://www.coventrypublicschools.org/article/3645261</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3645261</guid>
+      <pubDate>2026-12-07</pubDate>
+      <description>Coventry Public Schools: CGS: The Weekly Splash - 12/4/26</description>
+    </item>
     <item>
       <title>GHR: Weekly Update - 12/02/26</title>
       <link>https://www.coventrypublicschools.org/article/3637655</link>
@@ -134,20 +148,6 @@
       <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3233052</guid>
       <pubDate>2026-11-04</pubDate>
       <description>Coventry Public Schools: CHS: Excels in College and Career Readiness</description>
-    </item>
-    <item>
-      <title>Coventry Public Schools Accountability Index</title>
-      <link>https://www.coventrypublicschools.org/article/3233037</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3233037</guid>
-      <pubDate>2026-11-04</pubDate>
-      <description>Coventry Public Schools: Coventry Public Schools Accountability Index</description>
-    </item>
-    <item>
-      <title>GHR: Weekly Update - 11/4/26</title>
-      <link>https://www.coventrypublicschools.org/article/3232904</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3232904</guid>
-      <pubDate>2026-11-04</pubDate>
-      <description>Coventry Public Schools: GHR: Weekly Update - 11/4/26</description>
     </item>
   </channel>
 </rss>

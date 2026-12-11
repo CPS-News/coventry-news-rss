@@ -8,7 +8,14 @@
     <copyright>Coventry Public Schools</copyright>
     <ttl>15</ttl>
     <atom:link href="https://cps-news.github.io/coventry-news-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 10:29:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:47:23 +0000</lastBuildDate>
+    <item>
+      <title>CHS: Coventry Police Captain Visits CHS Youth and Law Class</title>
+      <link>https://www.coventrypublicschools.org/article/3654259</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3654259</guid>
+      <pubDate>2026-12-10</pubDate>
+      <description>Coventry Public Schools: CHS: Coventry Police Captain Visits CHS Youth and Law Class</description>
+    </item>
     <item>
       <title>GHR: Weekly Update - 12/9/26</title>
       <link>https://www.coventrypublicschools.org/article/3651101</link>
@@ -141,13 +148,6 @@
       <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3248921</guid>
       <pubDate>2026-11-12</pubDate>
       <description>Coventry Public Schools: CNH: Veterans Day Assembly</description>
-    </item>
-    <item>
-      <title>GHR: Weekly Update - 11/11/26</title>
-      <link>https://www.coventrypublicschools.org/article/3246900</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3246900</guid>
-      <pubDate>2026-11-11</pubDate>
-      <description>Coventry Public Schools: GHR: Weekly Update - 11/11/26</description>
     </item>
   </channel>
 </rss>

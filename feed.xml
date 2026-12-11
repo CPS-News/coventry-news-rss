@@ -8,7 +8,21 @@
     <copyright>Coventry Public Schools</copyright>
     <ttl>15</ttl>
     <atom:link href="https://cps-news.github.io/coventry-news-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 03:47:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:14:48 +0000</lastBuildDate>
+    <item>
+      <title>CGS: The Weekly Splash - 12/11/26</title>
+      <link>https://www.coventrypublicschools.org/article/3656820</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3656820</guid>
+      <pubDate>2026-12-11</pubDate>
+      <description>Coventry Public Schools: CGS: The Weekly Splash - 12/11/26</description>
+    </item>
+    <item>
+      <title>GHR &amp; CNH Author Visit</title>
+      <link>https://www.coventrypublicschools.org/article/3656579</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3656579</guid>
+      <pubDate>2026-12-11</pubDate>
+      <description>Coventry Public Schools: GHR &amp; CNH Author Visit</description>
+    </item>
     <item>
       <title>CHS: Coventry Police Captain Visits CHS Youth and Law Class</title>
       <link>https://www.coventrypublicschools.org/article/3654259</link>
@@ -134,20 +148,6 @@
       <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3249552</guid>
       <pubDate>2026-11-12</pubDate>
       <description>Coventry Public Schools: CHS: NLI Signing Day</description>
-    </item>
-    <item>
-      <title>GHR: CAS Art Awards</title>
-      <link>https://www.coventrypublicschools.org/article/3249524</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3249524</guid>
-      <pubDate>2026-11-12</pubDate>
-      <description>Coventry Public Schools: GHR: CAS Art Awards</description>
-    </item>
-    <item>
-      <title>CNH: Veterans Day Assembly</title>
-      <link>https://www.coventrypublicschools.org/article/3248921</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3248921</guid>
-      <pubDate>2026-11-12</pubDate>
-      <description>Coventry Public Schools: CNH: Veterans Day Assembly</description>
     </item>
   </channel>
 </rss>

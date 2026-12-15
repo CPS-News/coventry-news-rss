@@ -8,7 +8,14 @@
     <copyright>Coventry Public Schools</copyright>
     <ttl>15</ttl>
     <atom:link href="https://cps-news.github.io/coventry-news-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 06:30:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 02:32:27 +0000</lastBuildDate>
+    <item>
+      <title>December 2026 Coventry Spotlight</title>
+      <link>https://www.coventrypublicschools.org/article/3662759</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3662759</guid>
+      <pubDate>2026-12-14</pubDate>
+      <description>Coventry Public Schools: December 2026 Coventry Spotlight</description>
+    </item>
     <item>
       <title>CGS: The Weekly Splash - 12/11/26</title>
       <link>https://www.coventrypublicschools.org/article/3656820</link>
@@ -141,13 +148,6 @@
       <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3256425</guid>
       <pubDate>2026-11-16</pubDate>
       <description>Coventry Public Schools: November 2026 Coventry Spotlight</description>
-    </item>
-    <item>
-      <title>CHS: NLI Signing Day</title>
-      <link>https://www.coventrypublicschools.org/article/3249552</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3249552</guid>
-      <pubDate>2026-11-12</pubDate>
-      <description>Coventry Public Schools: CHS: NLI Signing Day</description>
     </item>
   </channel>
 </rss>

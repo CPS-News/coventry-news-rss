@@ -8,7 +8,14 @@
     <copyright>Coventry Public Schools</copyright>
     <ttl>15</ttl>
     <atom:link href="https://cps-news.github.io/coventry-news-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 02:32:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:02:24 +0000</lastBuildDate>
+    <item>
+      <title>CHS: Establishes New Science National Honor Society Chapter</title>
+      <link>https://www.coventrypublicschools.org/article/3665158</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3665158</guid>
+      <pubDate>2026-12-15</pubDate>
+      <description>Coventry Public Schools: CHS: Establishes New Science National Honor Society Chapter</description>
+    </item>
     <item>
       <title>December 2026 Coventry Spotlight</title>
       <link>https://www.coventrypublicschools.org/article/3662759</link>
@@ -141,13 +148,6 @@
       <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3256468</guid>
       <pubDate>2026-11-16</pubDate>
       <description>Coventry Public Schools: CGS: The Weekly Splash - 11/13/26</description>
-    </item>
-    <item>
-      <title>November 2026 Coventry Spotlight</title>
-      <link>https://www.coventrypublicschools.org/article/3256425</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3256425</guid>
-      <pubDate>2026-11-16</pubDate>
-      <description>Coventry Public Schools: November 2026 Coventry Spotlight</description>
     </item>
   </channel>
 </rss>

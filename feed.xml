@@ -8,7 +8,21 @@
     <copyright>Coventry Public Schools</copyright>
     <ttl>15</ttl>
     <atom:link href="https://cps-news.github.io/coventry-news-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 14:29:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:14:43 +0000</lastBuildDate>
+    <item>
+      <title>CNH/CHS: Coventry Music Students Benefit from Guest Artist Opportunities with The Hartt School</title>
+      <link>https://www.coventrypublicschools.org/article/3669576</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3669576</guid>
+      <pubDate>2026-12-17</pubDate>
+      <description>Coventry Public Schools: CNH/CHS: Coventry Music Students Benefit from Guest Artist Opportunities with The Hartt School</description>
+    </item>
+    <item>
+      <title>CHS: Community Outreach</title>
+      <link>https://www.coventrypublicschools.org/article/3669552</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3669552</guid>
+      <pubDate>2026-12-17</pubDate>
+      <description>Coventry Public Schools: CHS: Community Outreach</description>
+    </item>
     <item>
       <title>GHR: Weekly Update - 12/15/26</title>
       <link>https://www.coventrypublicschools.org/article/3667035</link>
@@ -134,20 +148,6 @@
       <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3264926</guid>
       <pubDate>2026-11-18</pubDate>
       <description>Coventry Public Schools: CHS: Students Participate in Regional Music Festival</description>
-    </item>
-    <item>
-      <title>GHR: Weekly Update - 11/18/26</title>
-      <link>https://www.coventrypublicschools.org/article/3262965</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3262965</guid>
-      <pubDate>2026-11-18</pubDate>
-      <description>Coventry Public Schools: GHR: Weekly Update - 11/18/26</description>
-    </item>
-    <item>
-      <title>GHR: Food Drive Success!</title>
-      <link>https://www.coventrypublicschools.org/article/3259457</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3259457</guid>
-      <pubDate>2026-11-17</pubDate>
-      <description>Coventry Public Schools: GHR: Food Drive Success!</description>
     </item>
   </channel>
 </rss>

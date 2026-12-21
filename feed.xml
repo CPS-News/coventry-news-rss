@@ -8,7 +8,21 @@
     <copyright>Coventry Public Schools</copyright>
     <ttl>15</ttl>
     <atom:link href="https://cps-news.github.io/coventry-news-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 07:23:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:07:44 +0000</lastBuildDate>
+    <item>
+      <title>CGS: The Weekly Splash - 12/18/26</title>
+      <link>https://www.coventrypublicschools.org/article/3675578</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3675578</guid>
+      <pubDate>2026-12-21</pubDate>
+      <description>Coventry Public Schools: CGS: The Weekly Splash - 12/18/26</description>
+    </item>
+    <item>
+      <title>CPS Families - AI Resources and Information for Students &amp; Families</title>
+      <link>https://www.coventrypublicschools.org/article/3675568</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3675568</guid>
+      <pubDate>2026-12-21</pubDate>
+      <description>Coventry Public Schools: CPS Families - AI Resources and Information for Students &amp; Families</description>
+    </item>
     <item>
       <title>CHS: Coventry Academy Police Luncheon</title>
       <link>https://www.coventrypublicschools.org/article/3673227</link>
@@ -134,20 +148,6 @@
       <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3540292</guid>
       <pubDate>2026-11-23</pubDate>
       <description>Coventry Public Schools: CHS: Girls Volleyball Team 2026 Championship Win!</description>
-    </item>
-    <item>
-      <title>CGS: The Weekly Splash - 11/20/26</title>
-      <link>https://www.coventrypublicschools.org/article/3538858</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3538858</guid>
-      <pubDate>2026-11-23</pubDate>
-      <description>Coventry Public Schools: CGS: The Weekly Splash - 11/20/26</description>
-    </item>
-    <item>
-      <title>HEEC: Pat's Preschool Post - November 2026</title>
-      <link>https://www.coventrypublicschools.org/article/3396423</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3396423</guid>
-      <pubDate>2026-11-20</pubDate>
-      <description>Coventry Public Schools: HEEC: Pat's Preschool Post - November 2026</description>
     </item>
   </channel>
 </rss>

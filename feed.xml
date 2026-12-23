@@ -8,7 +8,21 @@
     <copyright>Coventry Public Schools</copyright>
     <ttl>15</ttl>
     <atom:link href="https://cps-news.github.io/coventry-news-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 10:46:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:37:59 +0000</lastBuildDate>
+    <item>
+      <title>CGS Families - 2026 Sing A Long</title>
+      <link>https://www.coventrypublicschools.org/article/3681903</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3681903</guid>
+      <pubDate>2026-12-23</pubDate>
+      <description>Coventry Public Schools: CGS Families - 2026 Sing A Long</description>
+    </item>
+    <item>
+      <title>CHS: National Principals Association Advocacy Week</title>
+      <link>https://www.coventrypublicschools.org/article/3681709</link>
+      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3681709</guid>
+      <pubDate>2026-12-23</pubDate>
+      <description>Coventry Public Schools: CHS: National Principals Association Advocacy Week</description>
+    </item>
     <item>
       <title>CGS: The Weekly Splash - 12/18/26</title>
       <link>https://www.coventrypublicschools.org/article/3675578</link>
@@ -134,20 +148,6 @@
       <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3628298</guid>
       <pubDate>2026-11-25</pubDate>
       <description>Coventry Public Schools: CGS: The Weekly Splash - 11/25/26</description>
-    </item>
-    <item>
-      <title>GHR: Weekly Update - 11/25/26</title>
-      <link>https://www.coventrypublicschools.org/article/3627898</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3627898</guid>
-      <pubDate>2026-11-25</pubDate>
-      <description>Coventry Public Schools: GHR: Weekly Update - 11/25/26</description>
-    </item>
-    <item>
-      <title>CHS: Girls Volleyball Team 2026 Championship Win!</title>
-      <link>https://www.coventrypublicschools.org/article/3540292</link>
-      <guid isPermaLink="true">https://www.coventrypublicschools.org/article/3540292</guid>
-      <pubDate>2026-11-23</pubDate>
-      <description>Coventry Public Schools: CHS: Girls Volleyball Team 2026 Championship Win!</description>
     </item>
   </channel>
 </rss>
